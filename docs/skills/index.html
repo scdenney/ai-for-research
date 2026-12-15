@@ -202,7 +202,7 @@
       <button type="button" class="seg-btn" data-plat="antigravity" aria-pressed="false">Antigravity</button>
     </div>
   </div>
-  <p class="count" id="skill-count" aria-live="polite">Showing all 44 skills</p>
+  <p class="count" id="skill-count" aria-live="polite">Showing all 41 skills</p>
 </div></nav>
 
 <main class="wrap" id="main">
@@ -255,7 +255,7 @@
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/advisor/SKILL.md" aria-label="Open advisor on GitHub">↗</a>
       </div>
       <div class="cmds"><code class="cmd">/oss:advisor</code> <span class="cmd-sep">·</span> <code class="cmd">$advisor</code> <span class="cmd-sep">·</span> <code class="cmd">/advisor</code></div>
-      <p class="desc" id="desc-advisor">Ask for a second opinion before you commit to a decision or call work done. In Claude Code your own session holds the main seat, usually on Opus, and the advisor is always Fable. Your session picks how hard Fable thinks for each question: high by default, higher for a design decision or work that is stuck, and the maximum for a high-stakes call. In Codex the advisor is GPT-6.2 Astra, on the same three levels. In Antigravity it is Gemini 4 Carbon. It is an escalation from a working model, not a peer check: a session already on the top model should reach for orchestrate&rsquo;s outside readers or the committee instead. Advice only. It never edits your files.</p>
+      <p class="desc" id="desc-advisor">Ask for a second opinion before you commit to a decision or call work done. In Claude Code your own session holds the main seat, usually on Opus, and the advisor is always Fable. Your session picks how hard Fable thinks for each question: high by default, higher for a design decision or work that is stuck, and the maximum for a high-stakes call. In Codex the advisor is GPT-6.3 Astra, on the same three levels. In Antigravity it is Gemini 4 Carbon. It is an escalation from a working model, not a peer check: a session already on the top model should reach for orchestrate&rsquo;s outside readers or the committee instead. Advice only. It never edits your files.</p>
     </li>
         <li class="entry" id="orchestrate" data-cat="wo" data-plat="both" data-search="orchestrate workflow orchestration multi-model fable opus haiku effort codex gpt-6 astra gpt-6.1 sol luna lead detection /oss:orchestrate $orchestrate claude codex both /orchestrate antigravity gemini all">
       <div class="row">
@@ -265,11 +265,11 @@
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/orchestrate/SKILL.md" aria-label="Open orchestrate on GitHub">↗</a>
       </div>
       <div class="cmds"><code class="cmd">/oss:orchestrate</code> <span class="cmd-sep">·</span> <code class="cmd">$orchestrate</code> <span class="cmd-sep">·</span> <code class="cmd">/orchestrate</code></div>
-      <p class="desc" id="desc-orchestrate">Run a hard task past several AI models at once. The skill reads which model your session is on and takes the matching lead role. In Claude Code, a Fable or Opus session leads: it sends routine tool work (searching, collecting, extracting) to the small, cheap Haiku model and anything that needs judgment to Opus, choosing how hard Opus thinks for each piece by its difficulty. For an outside check it asks Gemini 4 Carbon first, with GPT-6.2 Astra as a third reader. In Codex, a GPT-6.2 Astra or GPT-6.2 Sol session leads, sends bounded work to Sol and mechanical work to the Luna tier, and can ask Claude or Gemini. In Antigravity, the session&rsquo;s Gemini model leads, hands work to subagents and workflow scripts, and can ask Claude or Codex. The outside readers answer without seeing each other, and a disagreement that survives one round goes to you.</p>
+      <p class="desc" id="desc-orchestrate">Run a hard task past several AI models at once. The skill reads which model your session is on and takes the matching lead role. In Claude Code, a Fable or Opus session leads: it sends routine tool work (searching, collecting, extracting) to the small, cheap Haiku model and anything that needs judgment to Opus, choosing how hard Opus thinks for each piece by its difficulty. For an outside check it asks Gemini 4 Carbon first, with GPT-6.3 Astra as a third reader. In Codex, a GPT-6.3 Astra or GPT-6.2 Sol session leads, sends bounded work to Sol and mechanical work to the Luna tier, and can ask Claude or Gemini. In Antigravity, the session&rsquo;s Gemini model leads, hands work to subagents and workflow scripts, and can ask Claude or Codex. The outside readers answer without seeing each other, and a disagreement that survives one round goes to you.</p>
     </li>
   </ul>
 
-  <button type="button" class="chapter" data-cat="id" aria-expanded="false" aria-controls="entries-id"><span class="num">IV</span><h2>Ideation</h2><span class="rule"></span><span class="n">2 skills</span><span class="chev" aria-hidden="true">›</span></button>
+  <button type="button" class="chapter" data-cat="id" aria-expanded="false" aria-controls="entries-id"><span class="num">IV</span><h2>Ideation</h2><span class="rule"></span><span class="n">1 skill</span><span class="chev" aria-hidden="true">›</span></button>
   <ul class="entries" id="entries-id" hidden>
         <li class="entry" id="diverge" data-cat="id" data-plat="both" data-search="diverge-codex codex mode diverge ideation brainstorm distinct approaches before implementing /oss:diverge $diverge codex claude both /diverge antigravity gemini all">
       <div class="row">
@@ -278,25 +278,14 @@
         </div>
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/diverge/SKILL.md" aria-label="Open diverge on GitHub">↗</a>
       </div>
-      <div class="cmds"><code class="cmd">/oss:diverge</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:diverge-gemini</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:diverge-codex</code> <span class="cmd-sep">·</span> <code class="cmd">$diverge</code> <span class="cmd-sep">·</span> <code class="cmd">/diverge</code></div>
+      <div class="cmds"><code class="cmd">/oss:diverge</code> <span class="cmd-sep">·</span> <code class="cmd">$diverge</code> <span class="cmd-sep">·</span> <code class="cmd">/diverge</code></div>
       <p class="desc" id="desc-diverge">Before committing to one approach, generate three to five different ones, from the safe option to the deliberately unconventional, so you&rsquo;re choosing between real options instead of the first idea. Runs entirely in whatever model and effort your current session already has, with no separate model call. With <code>--gemini</code> Gemini 4 Carbon generates the alternatives and your session builds the one you choose. With <code>--codex</code> Codex generates them and, once you choose, implements the chosen one.</p>
-    </li>
-        <!-- REMOVED UPSTREAM: research-grill is no longer in plugin/skills/ as of today. Review and remove if confirmed. -->
-    <li class="entry" id="research-grill" data-cat="id" data-plat="both" data-search="research-grill grill me grill-me grilling interview stress-test idea design defend thesis student pocock decisions.md wayfinder /oss:research-grill $research-grill claude codex both /research-grill antigravity gemini all">
-      <div class="row">
-        <div class="row-head">
-          <span class="tag-cat">ID</span><a class="name" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/research-grill/SKILL.md">research-grill</a><span class="leader" aria-hidden="true"></span><span class="tag-plat plat-both">all</span>
-        </div>
-        <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/research-grill/SKILL.md" aria-label="Open research-grill on GitHub">↗</a>
-      </div>
-      <div class="cmds"><code class="cmd">/oss:research-grill</code><code class="cmd">$research-grill</code> <span class="cmd-sep">·</span> <code class="cmd">/research-grill</code></div>
-      <p class="desc" id="desc-research-grill">Get interviewed about a research idea, design, or draft until nothing is left silently assumed. Each round asks every question that can be asked now, numbered, in plain language, with a one-line "why this matters" and a recommended answer; facts get looked up rather than asked; every settled decision is written to a file. Three stages: idea to falsifiable question, question to full design, design or draft to the objections a reviewer would raise. Works for a BA thesis or a grant. Adapted from Matt Pocock's grill-me.</p>
     </li>
   </ul>
 
   <button type="button" class="chapter" data-cat="rd" aria-expanded="false" aria-controls="entries-rd"><span class="num">V</span><h2>Research Design</h2><span class="rule"></span><span class="n">9 skills</span><span class="chev" aria-hidden="true">›</span></button>
   <ul class="entries" id="entries-rd" hidden>
-      <li class="entry" id="research-wayfinder" data-cat="rd" data-plat="both" data-search="research-wayfinder /research-wayfinder antigravity gemini all">
+      <li class="entry" id="research-wayfinder" data-cat="rd" data-plat="both" data-search="research-wayfinder research-grill grill me grill-me interview stress-test idea design defend thesis student pocock decisions.md decision map planning sessions /oss:research-wayfinder $research-wayfinder claude codex both /research-wayfinder antigravity gemini all">
       <div class="row">
         <div class="row-head">
           <span class="tag-cat">RD</span><a class="name" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/research-wayfinder/SKILL.md">research-wayfinder</a><span class="leader" aria-hidden="true"></span><span class="tag-plat plat-both">all</span>
@@ -304,7 +293,7 @@
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/research-wayfinder/SKILL.md" aria-label="Open research-wayfinder on GitHub">↗</a>
       </div>
       <div class="cmds"><code class="cmd">/oss:research-wayfinder</code> <span class="cmd-sep">·</span> <code class="cmd">$research-wayfinder</code> <span class="cmd-sep">·</span> <code class="cmd">/research-wayfinder</code></div>
-      <p class="desc" id="desc-research-wayfinder">Plans a study across many sessions instead of one long conversation, so the big open decisions in a design — what you're actually estimating, how you'll identify it, whether you have the statistical power, how you'll measure it — get resolved one at a time and written down, instead of re-argued every time you sit down. Ends with a pre-analysis plan ready to write up. Adapted from Matt Pocock's <code>wayfinder</code>, a similar tool built for planning software projects.</p>
+      <p class="desc" id="desc-research-wayfinder">Get interviewed about a study until nothing in the design is left silently assumed. Each round asks numbered questions in plain language, each with a one-line &ldquo;why this matters&rdquo; and a recommended answer. Facts get looked up rather than asked, and every settled decision is written to a file. One sitting takes an idea to a falsifiable question, a question to a full design, or a draft to the objections a reviewer would raise. A larger project becomes a map of open decisions, such as what you&rsquo;re actually estimating, how you&rsquo;ll identify it, whether you have the statistical power, and how you&rsquo;ll measure it. These get resolved one at a time across sessions, and the map ends in a pre-analysis plan ready to write up. Works for a BA thesis or a grant. Adapted from Matt Pocock&rsquo;s <code>grill-me</code> and <code>wayfinder</code>, similar tools built for planning software projects.</p>
     </li>
         <li class="entry" id="conjoint-design" data-cat="rd" data-plat="both" data-search="conjoint-design research design attributes amce amie power analysis /oss:conjoint-design $conjoint-design codex claude both /conjoint-design antigravity gemini all">
       <div class="row">
@@ -410,15 +399,15 @@
       <div class="cmds"><code class="cmd">/oss:text-classification</code> <span class="cmd-sep">·</span> <code class="cmd">$text-classification</code> <span class="cmd-sep">·</span> <code class="cmd">/text-classification</code></div>
       <p class="desc" id="desc-text-classification">Have an AI model sort text into categories you define, following a written codebook, then check its accuracy the way you'd check a human coder's.</p>
     </li>
-        <li class="entry" id="model-committee" data-cat="an" data-plat="both" data-search="model-committee analysis gpt opus fable sol chair deliberative judgment committee /oss:model-committee /oss:model-committee-fable /oss:model-committee-sol $model-committee codex claude both /model-committee antigravity gemini all">
+        <li class="entry" id="model-committee" data-cat="an" data-plat="both" data-search="model-committee analysis gpt opus fable sol chair deliberative judgment committee /oss:model-committee /oss:model-committee-opus carbon astra $model-committee codex claude both /model-committee antigravity gemini all">
       <div class="row">
         <div class="row-head">
           <span class="tag-cat">AN</span><a class="name" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/model-committee/SKILL.md">model-committee</a><span class="leader" aria-hidden="true"></span><span class="tag-plat plat-both">all</span>
         </div>
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/model-committee/SKILL.md" aria-label="Open model-committee on GitHub">↗</a>
       </div>
-      <div class="cmds"><code class="cmd">/oss:model-committee</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:model-committee-astra</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:model-committee-opus</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:model-committee-carbon</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:model-committee-sol</code> <span class="cmd-sep">·</span> <code class="cmd">$model-committee</code> <span class="cmd-sep">·</span> <code class="cmd">/model-committee</code></div>
-      <p class="desc" id="desc-model-committee">Have three AI models from three companies (Claude Opus, Gemini 4 Carbon, and GPT-6.2 Astra) discuss a judgment call with each other before settling on an answer, instead of asking just one. Each proposes on its own, then critiques all the proposals, then ranks the revised versions against a rubric you set beforehand. Add <code>--members claude,gemini</code> to seat two. The chair is a parameter, not a separate skill, and it never votes: <code>/oss:model-committee</code> has Fable run the meeting, <code>/oss:model-committee-carbon</code> and <code>/oss:model-committee-astra</code> hand the gavel to Gemini 4 Carbon or GPT-6.2 Astra, in which case that company&rsquo;s debater drops a tier so the chair is never grading its own twin, <code>/oss:model-committee-opus</code> keeps the cheap in-session Opus chair, and <code>/oss:model-committee-sol</code> uses a GPT-6.2 Sol chair with a GPT-6.1 Sol debater.</p>
+      <div class="cmds"><code class="cmd">/oss:model-committee</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:model-committee-opus</code> <span class="cmd-sep">·</span> <code class="cmd">$model-committee</code> <span class="cmd-sep">·</span> <code class="cmd">/model-committee</code></div>
+      <p class="desc" id="desc-model-committee">Have three AI models from three companies (Claude Opus, Gemini 4 Carbon, and GPT-6.3 Astra) discuss a judgment call with each other before settling on an answer, instead of asking just one. Each proposes on its own, then critiques all the proposals, then ranks the revised versions against a rubric you set beforehand. Add <code>--members claude,gemini</code> to seat two. The chair is a parameter, not a separate skill, and it never votes. Fable runs the meeting by default. <code>--chair carbon</code> and <code>--chair astra</code> hand the gavel to Gemini 4 Carbon or GPT-6.3 Astra, in which case that company&rsquo;s debater drops a tier so the chair is never grading its own twin. <code>--chair opus</code> (or <code>/oss:model-committee-opus</code>) keeps the cheap in-session Opus chair, and <code>--chair sol</code> uses a GPT-6.2 Sol chair with a GPT-6.1 Sol debater.</p>
     </li>
         <li class="entry" id="llm-calibration-logprobs" data-cat="an" data-plat="both" data-search="llm-calibration-logprobs analysis confidence token probabilities calibration ece brier /oss:llm-calibration-logprobs $llm-calibration-logprobs codex claude both /llm-calibration-logprobs antigravity gemini all">
       <div class="row">
@@ -432,7 +421,7 @@
     </li>
   </ul>
 
-  <button type="button" class="chapter" data-cat="cp" aria-expanded="false" aria-controls="entries-cp"><span class="num">VII</span><h2>Corpus Processing</h2><span class="rule"></span><span class="n">3 skills</span><span class="chev" aria-hidden="true">›</span></button>
+  <button type="button" class="chapter" data-cat="cp" aria-expanded="false" aria-controls="entries-cp"><span class="num">VII</span><h2>Corpus Processing</h2><span class="rule"></span><span class="n">2 skills</span><span class="chev" aria-hidden="true">›</span></button>
   <ul class="entries" id="entries-cp" hidden>
         <li class="entry" id="doc-to-markdown" data-cat="cp" data-plat="both" data-search="doc-to-markdown corpus processing pdf word docx powerpoint excel epub convert markdown read document extract tables scanned /oss:doc-to-markdown $doc-to-markdown codex claude both /doc-to-markdown antigravity gemini all">
       <div class="row">
@@ -444,30 +433,19 @@
       <div class="cmds"><code class="cmd">/oss:doc-to-markdown</code> <span class="cmd-sep">·</span> <code class="cmd">$doc-to-markdown</code> <span class="cmd-sep">·</span> <code class="cmd">/doc-to-markdown</code></div>
       <p class="desc" id="desc-doc-to-markdown">Hand the model a PDF, Word file, or slide deck and get a sensible read of it — deciding when the file can simply be read, when it needs converting, which converter suits that particular document, and whether the resulting text is worth keeping.</p>
     </li>
-        <li class="entry" id="vlm-ocr" data-cat="cp" data-plat="both" data-search="vlm-ocr vlm-ocr-pipeline vlm-ocr-evaluation post-ocr-cleanup ocr vision language model scanned pdf cer wer evaluate run clean multilingual korean polish provenance /oss:vlm-ocr $vlm-ocr claude codex both /vlm-ocr antigravity gemini all">
+        <li class="entry" id="vlm-ocr" data-cat="cp" data-plat="both" data-search="vlm-ocr vlm-ocr-pipeline vlm-ocr-evaluation post-ocr-cleanup ocr vision language model scanned pdf cer wer evaluate run clean multilingual korean polish provenance alice hpc cluster slurm leiden gpu vllm /oss:vlm-ocr $vlm-ocr claude codex both /vlm-ocr antigravity gemini all">
       <div class="row">
         <div class="row-head">
           <span class="tag-cat">CP</span><a class="name" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/vlm-ocr/SKILL.md">vlm-ocr</a><span class="leader" aria-hidden="true"></span><span class="tag-plat plat-both">all</span>
         </div>
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/vlm-ocr/SKILL.md" aria-label="Open vlm-ocr on GitHub">↗</a>
       </div>
-      <div class="cmds"><code class="cmd">/oss:vlm-ocr</code><code class="cmd">/oss:vlm-ocr-evaluation</code><code class="cmd">/oss:vlm-ocr-pipeline</code><code class="cmd">/oss:post-ocr-cleanup</code><code class="cmd">$vlm-ocr</code> <span class="cmd-sep">·</span> <code class="cmd">/vlm-ocr</code></div>
-      <p class="desc" id="desc-vlm-ocr">Turn scanned documents into text in four phases. Triage inventories the scans, works out their scripts and languages, and shortlists models for your hardware and data terms; evaluate compares OCR systems on ground truth (born-digital editions of the same books where they exist, otherwise a model read checked against the scans) and gates the bulk run with rules set in advance; run builds the vision-language-model pipeline; clean removes model artifacts, checks what every cleaning rule deletes, and corrects the output. It ships a corpus triage script, a resumable OCR client, and a dated model shortlist. The three older names still work and force a phase.</p>
-    </li>
-        <!-- REMOVED UPSTREAM: vlm-ocr-alice is no longer in plugin/skills/ as of today. Review and remove if confirmed. -->
-    <li class="entry" id="vlm-ocr-alice" data-cat="cp" data-plat="both" data-search="vlm-ocr-alice alice hpc cluster slurm leiden gpu vllm ocr a40 a100 /oss:vlm-ocr-alice $vlm-ocr-alice claude codex both /vlm-ocr-alice antigravity gemini all">
-      <div class="row">
-        <div class="row-head">
-          <span class="tag-cat">CP</span><a class="name" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/vlm-ocr-alice/SKILL.md">vlm-ocr-alice</a><span class="leader" aria-hidden="true"></span><span class="tag-plat plat-both">all</span>
-        </div>
-        <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/vlm-ocr-alice/SKILL.md" aria-label="Open vlm-ocr-alice on GitHub">↗</a>
-      </div>
-      <div class="cmds"><code class="cmd">/oss:vlm-ocr-alice</code> <span class="cmd-sep">·</span> <code class="cmd">$vlm-ocr-alice</code> <span class="cmd-sep">·</span> <code class="cmd">/vlm-ocr-alice</code></div>
-      <p class="desc" id="desc-vlm-ocr-alice">Run the GPU part of a vlm-ocr pipeline on Leiden University's ALICE cluster: whether your corpus needs ALICE at all, which partition fits the model, where to keep scans and model weights, a ready SLURM job that serves the model and reads the pages, a test job before the bulk run, and the cluster problems met in two runs, 36,000 Korean and 48,000 Polish pages.</p>
+      <div class="cmds"><code class="cmd">/oss:vlm-ocr</code> <span class="cmd-sep">·</span> <code class="cmd">$vlm-ocr</code> <span class="cmd-sep">·</span> <code class="cmd">/vlm-ocr</code></div>
+      <p class="desc" id="desc-vlm-ocr">Turn scanned documents into text in four phases. Triage inventories the scans, works out their scripts and languages, and shortlists models for your hardware and data terms; evaluate compares OCR systems on ground truth (born-digital editions of the same books where they exist, otherwise a model read checked against the scans) and gates the bulk run with rules set in advance; run builds the vision-language-model pipeline; clean removes model artifacts, checks what every cleaning rule deletes, and corrects the output. It ships a corpus triage script, a resumable OCR client, a dated model shortlist, and a guide with a ready SLURM job for running the GPU part on Leiden University&rsquo;s ALICE cluster. Name a phase to start there.</p>
     </li>
   </ul>
 
-  <button type="button" class="chapter" data-cat="wr" aria-expanded="false" aria-controls="entries-wr"><span class="num">VIII</span><h2>Writing &amp; Reporting</h2><span class="rule"></span><span class="n">7 skills</span><span class="chev" aria-hidden="true">›</span></button>
+  <button type="button" class="chapter" data-cat="wr" aria-expanded="false" aria-controls="entries-wr"><span class="num">VIII</span><h2>Writing &amp; Reporting</h2><span class="rule"></span><span class="n">8 skills</span><span class="chev" aria-hidden="true">›</span></button>
   <ul class="entries" id="entries-wr" hidden>
         <li class="entry" id="hypothesis-building" data-cat="wr" data-plat="both" data-search="hypothesis-building writing reporting falsifiable dag equivalence testing /oss:hypothesis-building $hypothesis-building codex claude both /hypothesis-building antigravity gemini all">
       <div class="row">
@@ -575,7 +553,7 @@
     </li>
   </ul>
 
-  <button type="button" class="chapter" data-cat="mq" aria-expanded="false" aria-controls="entries-mq"><span class="num">X</span><h2>Manuscript QA</h2><span class="rule"></span><span class="n">4 skills</span><span class="chev" aria-hidden="true">›</span></button>
+  <button type="button" class="chapter" data-cat="mq" aria-expanded="false" aria-controls="entries-mq"><span class="num">X</span><h2>Manuscript QA</h2><span class="rule"></span><span class="n">6 skills</span><span class="chev" aria-hidden="true">›</span></button>
   <ul class="entries" id="entries-mq" hidden>
         <li class="entry" id="citation-check" data-cat="mq" data-plat="both" data-search="citation-check manuscript qa references fabrication parity doi /oss:citation-check $citation-check codex claude both /citation-check antigravity gemini all">
       <div class="row">
@@ -614,8 +592,8 @@
         </div>
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/replication-package/SKILL.md" aria-label="Open replication-package on GitHub">↗</a>
       </div>
-      <div class="cmds"><code class="cmd">/oss:replication-package</code><code class="cmd">/oss:fair-check</code> <span class="cmd-sep">·</span> <code class="cmd">$replication-package</code> <span class="cmd-sep">·</span> <code class="cmd">/replication-package</code></div>
-      <p class="desc" id="desc-replication-package">Build or check a replication package, the folder of data and code plus the documentation someone else would need to reproduce your results. Its <code>audit</code> mode (or the older fair-check name) checks a finished package and manuscript, including a FAIR block: data, code, materials, and prompts available under stated licenses and persistent identifiers, with reuse conditions spelled out.</p>
+      <div class="cmds"><code class="cmd">/oss:replication-package</code> <span class="cmd-sep">·</span> <code class="cmd">$replication-package</code> <span class="cmd-sep">·</span> <code class="cmd">/replication-package</code></div>
+      <p class="desc" id="desc-replication-package">Build or check a replication package, the folder of data and code plus the documentation someone else would need to reproduce your results. Its <code>audit</code> mode checks a finished package and manuscript, including a FAIR block: data, code, materials, and prompts available under stated licenses and persistent identifiers, with reuse conditions spelled out.</p>
     </li>
       <li class="entry" id="results-trace" data-cat="mq" data-plat="both" data-search="results-trace check that every number in your paper, in the tables, the figures, and the text, matches what your code produced. it points to the script line and output file behind each one, reports where the paper and the output disagree, and lists any number that no code produces. /oss:results-trace $results-trace /results-trace codex claude antigravity gemini all both">
       <div class="row">
@@ -648,19 +626,8 @@
         </div>
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/paper-review-lite/SKILL.md" aria-label="Open paper-review-lite on GitHub">↗</a>
       </div>
-      <div class="cmds"><code class="cmd">/oss:paper-review-lite</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:paper-review-lite-gemini</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:paper-review-lite-codex</code> <span class="cmd-sep">·</span> <code class="cmd">$paper-review-lite</code> <span class="cmd-sep">·</span> <code class="cmd">/paper-review-lite</code></div>
+      <div class="cmds"><code class="cmd">/oss:paper-review-lite</code> <span class="cmd-sep">·</span> <code class="cmd">/oss:paper-review-lite-codex</code> <span class="cmd-sep">·</span> <code class="cmd">$paper-review-lite</code> <span class="cmd-sep">·</span> <code class="cmd">/paper-review-lite</code></div>
       <p class="desc" id="desc-paper-review-lite">Run a manuscript through a pre-submission review that checks its claims against actual quotes from the text, catching overclaiming before a real reviewer does. With <code>--gemini</code> the same audit runs on Claude and on Gemini independently and the findings are cross-checked with a confidence column. <code>--codex</code> does the same with Codex, and both flags together run three independent reviews.</p>
-    </li>
-        <!-- REMOVED UPSTREAM: presubmit is no longer in plugin/skills/ as of today. Review and remove if confirmed. -->
-    <li class="entry" id="presubmit" data-cat="rs" data-plat="claude" data-search="presubmit review submission wizard cli 30 stage pipeline /oss:presubmit claude only haiku sonnet opus fable model tiers">
-      <div class="row">
-        <div class="row-head">
-          <span class="tag-cat">RS</span><a class="name" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/presubmit/SKILL.md">presubmit</a><span class="leader" aria-hidden="true"></span><span class="tag-plat plat-claude">Claude&nbsp;only</span>
-        </div>
-        <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/presubmit/SKILL.md" aria-label="Open presubmit on GitHub">↗</a>
-      </div>
-      <div class="cmds"><code class="cmd">/oss:presubmit</code></div>
-      <p class="desc" id="desc-presubmit">A guided walkthrough of a much larger, 30-plus-stage automated pre-submission review tool (the standalone <a href="https://github.com/scdenney/presubmit">presubmit</a> CLI, API-billed). It routes each stage to one of four Claude tiers by task difficulty. Haiku handles mechanical extraction, Sonnet handles bounded verification, Opus runs the adversarial Red Team, and Fable handles the Blue Team/Assessment/Reviewer synthesis that judges the Red Team's findings — so the critics and their judge aren't sharing a model. ~$2–4 per full run on an 80-page paper. A short article runs well under $2.</p>
     </li>
         <li class="entry" id="journal-review" data-cat="rs" data-plat="both" data-search="journal-review review submission referee report third party /oss:journal-review $journal-review codex claude both /journal-review antigravity gemini all">
       <div class="row">
@@ -682,7 +649,7 @@
       <div class="cmds"><code class="cmd">/oss:referee-response</code><code class="cmd">$referee-response</code> <span class="cmd-sep">·</span> <code class="cmd">/referee-response</code></div>
       <p class="desc" id="desc-referee-response">Organize your response to peer review without letting the AI write the science. It pulls every distinct point out of the referee reports and the editor's letter, tags severity and type, orders the revision so upstream changes come first, flags the points you might reasonably push back on as questions for you, and builds the response letter as a numbered comment / response / location table with the substantive answers left as placeholders for you to fill. A check mode then confirms every point is answered and every cited location exists.</p>
     </li>
-      <li class="entry" id="submission-check" data-cat="rs" data-plat="both" data-search="submission-check needs review check a package against the target journal's current rules before upload, or after the office returns it. quotes each rule with its date, measures the files (length on the journal's own basis, anonymity down to file properties and hidden text, leftovers), compares the title, abstract, and counts across files, and assembles the upload set. the authors submit. /oss:submission-check $submission-check /submission-check codex claude antigravity gemini all both">
+      <li class="entry" id="submission-check" data-cat="rs" data-plat="both" data-search="submission-check journal submission rules author guidelines package upload set anonymity blinding word count limit templates returned editorial office /oss:submission-check $submission-check claude codex both /submission-check antigravity gemini all">
       <div class="row">
         <div class="row-head">
           <span class="tag-cat">RS</span><a class="name" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/submission-check/SKILL.md">submission-check</a><span class="leader" aria-hidden="true"></span><span class="tag-plat plat-both">all</span>
@@ -690,14 +657,14 @@
         <a class="ext-link" href="https://github.com/scdenney/open-science-skills/blob/main/plugin/skills/submission-check/SKILL.md" aria-label="Open submission-check on GitHub">↗</a>
       </div>
       <div class="cmds"><code class="cmd">/oss:submission-check</code> <span class="cmd-sep">·</span> <code class="cmd">$submission-check</code> <span class="cmd-sep">·</span> <code class="cmd">/submission-check</code></div>
-      <p class="desc" id="desc-submission-check"><em>[needs review — paraphrase in plain language, source repo says:]</em> Check a package against the target journal's current rules before upload, or after the office returns it. Quotes each rule with its date, measures the files (length on the journal's own basis, anonymity down to file properties and hidden text, leftovers), compares the title, abstract, and counts across files, and assembles the upload set. The authors submit.</p>
+      <p class="desc" id="desc-submission-check">Verify that a submission package meets the journal&rsquo;s rules before you submit it or when the submission package is returned from the editorial office. It parses the journal&rsquo;s up-to-date author guidelines from the author pages and then enumerates all the rules in the journal&rsquo;s words, together with date and passes/fails for your submission files. It then calculates properties of your submission files, such as the number of words (as the journal defines that), where your name appears (including hard-to-find spots such as links, hidden text, file properties, etc.), and whether the title, abstract, and word count match across all submitted files. For anything it cannot check, it indicates that it was not checked. It assembles the set of files to be uploaded and draft answers to the submission form questions. You then do the submitting.</p>
     </li>
   </ul>
 
   <p id="empty">No skills match your search. Try a different word, or clear the category filter.</p>
 
-  <p class="note">This index mirrors <a href="https://github.com/scdenney/open-science-skills">Open Science Skills</a> as of 15 December 2026 (v2.47.0). It includes 44 skills on Claude Code (<code>/oss:name</code>) and 43 on Codex (<code>$name</code>) and Google Antigravity (<code>/name</code>). Most run on all three platforms, with a few platform-specific exceptions. The library also carries an experimental deliverable pipeline, not listed here: it manages writing projects rather than research methods, and its interfaces are still moving.</p>
-  <p class="note note-cont">Every skill loads only when invoked by name, so none uses session resources until needed. All aliases still work. The Codex library follows the same logic.</p>
+  <p class="note">This index mirrors <a href="https://github.com/scdenney/open-science-skills">Open Science Skills</a> as of 15 December 2026 (v2.47.0). It includes 41 skills on Claude Code (<code>/oss:name</code>) and 41 on Codex (<code>$name</code>) and Google Antigravity (<code>/name</code>). All of them run on all three platforms. The library also carries an experimental deliverable pipeline, not listed here: it manages writing projects rather than research methods, and its interfaces are still moving.</p>
+  <p class="note note-cont">Every skill loads only when invoked by name, so none uses session resources until needed. The Codex library follows the same logic.</p>
 
 </main>
 

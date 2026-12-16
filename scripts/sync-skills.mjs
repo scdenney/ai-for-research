@@ -22,10 +22,9 @@ const PAGE_PATH = join(import.meta.dirname, "..", "docs", "skills", "index.html"
 
 // Category name (as it appears in the OSS README's ### headings) -> the
 // two-letter code and roman numeral already used on the skills page.
-// Categories deliberately not published. The deliverable pipeline is experimental and
-// manages writing projects rather than research methods, so it is excluded by choice --
-// silently, so it is never reported as a new category needing a hand-built chapter.
-const EXCLUDED_CATEGORIES = [/^Deliverable pipeline/];
+// Categories deliberately not published: matched silently, so they are never reported
+// as a new category needing a hand-built chapter. None at the moment.
+const EXCLUDED_CATEGORIES = [];
 
 const CATEGORY_MAP = {
   "Project Setup": { code: "ps", roman: "I" },
@@ -64,11 +63,12 @@ function parseReadmeCatalog(readme) {
     const skills = [];
     // The README catalog switched from HTML tables to Markdown tables on
     // 2026-07-11: one row per skill, shaped
-    //   | [slug](plugin/skills/slug/SKILL.md) | Platform | `command` | Description |
+    //   | [slug](plugin/skills/slug/SKILL.md) | `command` | Description |
+    // Until 2.47.0 a Platform column stood before the command. Both shapes parse.
     // Only plugin/skills rows are parsed; Codex-only rows (which link into
     // codex/) are curated on the page by hand, and the removal check below
     // already unions the codex/ directory so they are never flagged.
-    const rowRe = /^\|\s*\[([a-z0-9-]+)\]\(plugin\/skills\/[a-z0-9-]+\/SKILL\.md\)\s*\|[^|]*\|[^|]*\|\s*(.+?)\s*\|\s*$/gm;
+    const rowRe = /^\|\s*\[([a-z0-9-]+)\]\(plugin\/skills\/[a-z0-9-]+\/SKILL\.md\)\s*\|(?:[^|`]*\|)?\s*`[^|`]*`\s*\|\s*(.+?)\s*\|\s*$/gm;
     let m;
     while ((m = rowRe.exec(block))) {
       skills.push({ slug: m[1], description: stripHtml(m[2]) });
